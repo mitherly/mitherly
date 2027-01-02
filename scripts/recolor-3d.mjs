@@ -48,6 +48,7 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith('.svg'))) {
     }
     return m;
   });
+  svg = svg.replace(/>contributions</g, '>контрибуций<');
   writeFileSync(p, svg);
   console.log('recolor:', f);
 }
