@@ -129,8 +129,8 @@
 
 <a href="https://skillicons.dev">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="стек" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Crust%2Chtml%2Ccss%2Cflask%2Cfastapi%2Cnodejs%2Celectron%2Cgit%2Cgithub%2Cnpm&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Crust%2Chtml%2Ccss%2Cflask%2Cfastapi%2Cnodejs%2Celectron%2Cgit%2Cgithub%2Cnpm&theme=dark" alt="стек" />
   </picture>
 </a>
 
@@ -160,7 +160,7 @@
           <img src="./assets/pin-Nami-browser.svg" width="100%" alt="Nami-browser" />
         </picture>
       </a>
-      <br><sub>**[код](https://github.com/mitherly/Nami-browser)** · **[релиз](https://github.com/mitherly/Nami-browser/releases/latest)**</sub>
+      <br><sub><b><a href="https://github.com/mitherly/Nami-browser">код</a></b> · <b><a href="https://github.com/mitherly/Nami-browser/releases/latest">релиз</a></b></sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/PupsVisuals">
@@ -169,7 +169,7 @@
           <img src="./assets/pin-PupsVisuals.svg" width="100%" alt="PupsVisuals" />
         </picture>
       </a>
-      <br><sub>**[код](https://github.com/mitherly/PupsVisuals)** · **[релиз](https://github.com/mitherly/PupsVisuals/releases/latest)**</sub>
+      <br><sub><b><a href="https://github.com/mitherly/PupsVisuals">код</a></b> · <b><a href="https://github.com/mitherly/PupsVisuals/releases/latest">релиз</a></b></sub>
     </td>
   </tr>
   <tr>
@@ -180,7 +180,7 @@
           <img src="./assets/pin-VK-Wave.svg" width="100%" alt="VK-Wave" />
         </picture>
       </a>
-      <br><sub>**[код](https://github.com/mitherly/VK-Wave)** · **[релиз](https://github.com/mitherly/VK-Wave/releases/latest)**</sub>
+      <br><sub><b><a href="https://github.com/mitherly/VK-Wave">код</a></b> · <b><a href="https://github.com/mitherly/VK-Wave/releases/latest">релиз</a></b></sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/sweetgram-fork">
@@ -189,7 +189,7 @@
           <img src="./assets/pin-sweetgram-fork.svg" width="100%" alt="sweetgram-fork" />
         </picture>
       </a>
-      <br><sub>**[код](https://github.com/mitherly/sweetgram-fork)** · **[релиз](https://github.com/mitherly/sweetgram-fork/releases/latest)**</sub>
+      <br><sub><b><a href="https://github.com/mitherly/sweetgram-fork">код</a></b> · <b><a href="https://github.com/mitherly/sweetgram-fork/releases/latest">релиз</a></b></sub>
     </td>
   </tr>
   <tr>
@@ -200,7 +200,7 @@
           <img src="./assets/pin-nscan.svg" width="100%" alt="nscan" />
         </picture>
       </a>
-      <br><sub>**[код](https://github.com/mitherly/nscan)** · **[релиз](https://github.com/mitherly/nscan/releases/latest)**</sub>
+      <br><sub><b><a href="https://github.com/mitherly/nscan">код</a></b> · <b><a href="https://github.com/mitherly/nscan/releases/latest">релиз</a></b></sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/arsenalsmp">
@@ -209,7 +209,7 @@
           <img src="./assets/pin-arsenalsmp.svg" width="100%" alt="arsenalsmp" />
         </picture>
       </a>
-      <br><sub>**[код](https://github.com/mitherly/arsenalsmp)** · **[демо](https://mitherly.github.io/arsenalsmp/)**</sub>
+      <br><sub><b><a href="https://github.com/mitherly/arsenalsmp">код</a></b> · <b><a href="https://mitherly.github.io/arsenalsmp/">демо</a></b></sub>
     </td>
   </tr>
 </table>
@@ -305,7 +305,7 @@
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mitherly&color=38BDF8&style=flat-square&label=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F" alt="просмотры профиля" />
+  <img src="https://komarev.com/ghpvc/?username=mitherly&color=38BDF8&style=for-the-badge&label=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F" alt="просмотры профиля" />
 </div>
 
 <div align="center">
