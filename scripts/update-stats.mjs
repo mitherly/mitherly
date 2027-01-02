@@ -21,15 +21,21 @@ const LANG_COLORS = {
 };
 const FONT = 'Segoe UI, Verdana, sans-serif';
 
-// curated descriptions for pin cards (Russian, profile voice)
+// curated descriptions and statuses for pin cards (Russian, profile voice)
 const PINS = [
-  { repo: 'Nami-browser', desc: 'Лёгкий браузер для Windows с Nami AI и Discord RPC' },
-  { repo: 'PupsVisuals', desc: 'Liquid Glass HUD, GLSL-небо и оптимизация FPS' },
-  { repo: 'VK-Wave', desc: 'Клиент VK Music на Electron с Discord RPC' },
-  { repo: 'sweetgram-fork', desc: 'Форк Telegram в розовом стиле и с авторскими фичами' },
-  { repo: 'nscan', desc: 'Простой сетевой сканер в духе nmap' },
-  { repo: 'arsenalsmp', desc: 'Сайт Minecraft-сервера ArsenalSMP' },
+  { repo: 'Nami-browser', title: 'Nami Browser', desc: 'Лёгкий браузер для Windows с Nami AI и Discord RPC', status: 'в разработке' },
+  { repo: 'PupsVisuals', desc: 'Liquid Glass HUD, GLSL-небо и оптимизация FPS', status: 'готово' },
+  { repo: 'VK-Wave', desc: 'Клиент VK Music на Electron с Discord RPC', status: 'готово' },
+  { repo: 'sweetgram-fork', desc: 'Форк Telegram в розовом стиле и с авторскими фичами', status: 'готово' },
+  { repo: 'nscan', desc: 'Простой сетевой сканер в духе nmap', status: 'готово' },
+  { repo: 'arsenalsmp', desc: 'Сайт Minecraft-сервера ArsenalSMP', status: 'онлайн' },
 ];
+
+const STATUS_STYLES = {
+  'в разработке': { fg: '#38BDF8', bg: '#10314A' },
+  'готово': { fg: '#57D394', bg: '#12352B' },
+  'онлайн': { fg: '#7DD3FC', bg: '#10314A' },
+};
 
 // ---------- helpers ----------
 let token = process.env.GITHUB_TOKEN || '';
@@ -69,6 +75,13 @@ const wrap = (text, max) => {
   return lines.slice(0, 2); // pins show max 2 lines
 };
 const save = (name, svg) => { writeFileSync(join(OUT, name), svg); console.log('  +', name); };
+const fmtDateRu = (iso) => new Intl.DateTimeFormat('ru-RU', {
+  day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Europe/Moscow',
+}).format(new Date(iso)).replace(/\s*г\.$/, '');
+const fmtDateRuLong = (date) => new Intl.DateTimeFormat('ru-RU', {
+  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Moscow',
+}).format(date).replace(/\s*г\.$/, '');
+const truncate = (s, max) => (s.length > max ? `${s.slice(0, max - 1)}…` : s);
 
 // ---------- data ----------
 console.log('fetching github data...');
@@ -108,6 +121,38 @@ const topLangs = Object.entries(langBytes)
   }));
 
 console.log(`commits=${commits} stars=${stars} repos=${repos.length} langs=${topLangs.length}`);
+
+// ---------- live metadata for pin cards and "now" block ----------
+const pinMeta = {};
+for (const pin of PINS) {
+  const r = repos.find((x) => x.name === pin.repo);
+  if (!r) { console.log('  ! repo not found:', pin.repo); continue; }
+  let release = null;
+  const relRes = await apiResponse(`/repos/${user.login}/${pin.repo}/releases/latest`);
+  if (relRes.ok) {
+    const rel = await relRes.json();
+    release = rel.tag_name || null;
+  }
+  pinMeta[pin.repo] = { repo: r, release };
+}
+
+const nowRepo = repos
+  .filter((r) => !r.fork && r.name !== user.login)
+  .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))[0];
+let nowCommit = null;
+if (nowRepo) {
+  const commitsRes = await apiResponse(`/repos/${user.login}/${nowRepo.name}/commits?per_page=1`);
+  if (commitsRes.ok) {
+    const list = await commitsRes.json();
+    if (list[0]) {
+      nowCommit = {
+        message: list[0].commit.message.split('\n')[0],
+        date: list[0].commit.committer.date,
+      };
+    }
+  }
+}
+console.log(`now=${nowRepo ? nowRepo.name : '-'} release=${nowRepo && pinMeta[nowRepo.name] ? pinMeta[nowRepo.name].release : '-'}`);
 
 mkdirSync(OUT, { recursive: true });
 
@@ -182,6 +227,36 @@ ${bars.join('\n')}
 </svg>`);
 }
 
+// ---------- "now" block ----------
+if (nowRepo) {
+  const nowPin = PINS.find((p) => p.repo === nowRepo.name);
+  const nowTitle = nowPin?.title || nowRepo.name;
+  const nowDesc = nowPin?.desc || nowRepo.description || '';
+  const nowRelease = pinMeta[nowRepo.name]?.release;
+  const nowDate = fmtDateRuLong(new Date());
+  const releaseLine = nowRelease ? `последний релиз ${nowRelease}` : 'релиза пока нет';
+  const commitLine = nowCommit
+    ? `последний коммит: ${truncate(nowCommit.message, 56)}`
+    : 'последний коммит: —';
+  save('now.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="850" height="148" viewBox="0 0 850 148">
+  <defs>
+    <linearGradient id="nowAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="850" height="148" rx="16" fill="${C.bg}" stroke="${C.border}" />
+  <rect x="18" y="22" width="4" height="104" rx="2" fill="url(#nowAccent)" />
+  <circle cx="44" cy="38" r="4.5" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="58" y="42" font-family="${FONT}" font-size="10" letter-spacing="2" fill="${C.muted}">СЕЙЧАС · ${esc(nowDate)}</text>
+  <text x="36" y="82" font-family="${FONT}" font-size="28" font-weight="700" fill="${C.num}">${esc(nowTitle)}</text>
+  <text x="36" y="107" font-family="${FONT}" font-size="13" fill="${C.text}">${esc(truncate(nowDesc, 78))}</text>
+  <text x="36" y="131" font-family="${FONT}" font-size="11" fill="${C.muted}">${esc(releaseLine)}  ·  ${esc(commitLine)}</text>
+</svg>`);
+}
+
 // ---------- stats card (2x2) ----------
 const statsItems = [
   { label: 'ВСЕГО КОММИТОВ', value: `${commits}+` },
@@ -218,23 +293,34 @@ const statsItems = [
 </svg>`);
 }
 
-// ---------- pin cards ----------
+// ---------- pin cards (live status, release and updated date) ----------
 for (const pin of PINS) {
-  const r = repos.find((x) => x.name === pin.repo);
-  if (!r) { console.log('  ! repo not found:', pin.repo); continue; }
+  const meta = pinMeta[pin.repo];
+  if (!meta) continue;
+  const { repo: r, release } = meta;
   const lang = r.language || 'Code';
   const color = LANG_COLORS[lang] || '#8b949e';
   const lines = wrap(pin.desc, 47);
+  const descStart = lines.length > 1 ? 54 : 62;
   const descSvg = lines.map((l, i) =>
-    `<text x="20" y="${54 + i * 18}" font-family="${FONT}" font-size="12" fill="${C.text}">${esc(l)}</text>`).join('');
-  const h = lines.length > 1 ? 110 : 100;
-  save(`pin-${pin.repo}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="356" height="${h}" viewBox="0 0 356 ${h}">
-  <rect width="356" height="${h}" rx="14" fill="${C.bg}" stroke="${C.border}" />
-  <text x="20" y="32" font-family="${FONT}" font-size="15" font-weight="600" fill="${C.title}">${esc(pin.repo)}</text>
+    `<text x="20" y="${descStart + i * 17}" font-family="${FONT}" font-size="12" fill="${C.text}">${esc(l)}</text>`).join('');
+  const st = STATUS_STYLES[pin.status] || STATUS_STYLES['готово'];
+  const pillW = Math.max(62, Math.round(pin.status.length * 5.9 + 18));
+  const pillX = 336 - pillW;
+  const updated = r.pushed_at ? fmtDateRu(r.pushed_at) : '—';
+  const version = release || 'без релиза';
+  save(`pin-${pin.repo}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="356" height="140" viewBox="0 0 356 140">
+  <rect width="356" height="140" rx="14" fill="${C.bg}" stroke="${C.border}" />
+  <text x="20" y="30" font-family="${FONT}" font-size="15" font-weight="600" fill="${C.title}">${esc(pin.repo)}</text>
+  <rect x="${pillX}" y="14" width="${pillW}" height="20" rx="10" fill="${st.bg}" stroke="${st.fg}" stroke-opacity="0.45" />
+  <text x="${pillX + pillW / 2}" y="28" text-anchor="middle" font-family="${FONT}" font-size="10" font-weight="600" fill="${st.fg}">${esc(pin.status)}</text>
   ${descSvg}
-  <circle cx="25" cy="${h - 17}" r="5" fill="${color}" />
-  <text x="36" y="${h - 13}" font-family="${FONT}" font-size="11" fill="${C.muted}">${esc(lang)}</text>
-  <text x="336" y="${h - 13}" text-anchor="end" font-family="${FONT}" font-size="12" fill="${C.star}">★ ${r.stargazers_count}</text>
+  <line x1="20" y1="88" x2="336" y2="88" stroke="${C.border}" stroke-width="1" />
+  <circle cx="25" cy="106" r="5" fill="${color}" />
+  <text x="36" y="110" font-family="${FONT}" font-size="11" fill="${C.muted}">${esc(lang)}</text>
+  <text x="336" y="110" text-anchor="end" font-family="${FONT}" font-size="12" fill="${C.star}">★ ${r.stargazers_count}</text>
+  <text x="20" y="128" font-family="${FONT}" font-size="11" fill="${C.muted}">обновлён ${esc(updated)}</text>
+  <text x="336" y="128" text-anchor="end" font-family="${FONT}" font-size="11" font-weight="600" fill="${release ? C.accent : C.muted}">${esc(version)}</text>
 </svg>`);
 }
 

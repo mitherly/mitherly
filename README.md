@@ -32,6 +32,16 @@
 
 ---
 
+## ⏳ сейчас
+
+<div align="center">
+  <a href="https://github.com/mitherly/Nami-browser">
+    <img src="./assets/now.svg" width="100%" alt="Сейчас: Nami Browser — последний релиз и последний коммит" />
+  </a>
+</div>
+
+---
+
 ## 🚀 избранный проект · Nami Browser
 
 <div align="center">
@@ -56,6 +66,11 @@
 [![Исходники](https://img.shields.io/badge/%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8-Nami--browser-38BDF8?style=for-the-badge&logo=github&logoColor=0D1B2A)](https://github.com/mitherly/Nami-browser)
 [![Скачать](https://img.shields.io/badge/%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-Nami--Setup.exe-d97757?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mitherly/Nami-browser/releases/latest/download/Nami-Setup.exe)
 
+</div>
+
+<div align="center">
+  <img src="./assets/screenshots/nami-demo.gif" width="100%" alt="GIF-демо Nami Browser: новая вкладка, Nami AI, темы и командная палитра" />
+  <br><sub>анимированный тур по возможностям Nami Browser</sub>
 </div>
 
 <table>
@@ -118,11 +133,13 @@
       <a href="https://github.com/mitherly/Nami-browser">
         <img src="./assets/pin-Nami-browser.svg" width="100%" alt="Nami-browser" />
       </a>
+      <br><sub>**[код](https://github.com/mitherly/Nami-browser)** · **[релиз](https://github.com/mitherly/Nami-browser/releases/latest)**</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/PupsVisuals">
         <img src="./assets/pin-PupsVisuals.svg" width="100%" alt="PupsVisuals" />
       </a>
+      <br><sub>**[код](https://github.com/mitherly/PupsVisuals)** · **[релиз](https://github.com/mitherly/PupsVisuals/releases/latest)**</sub>
     </td>
   </tr>
   <tr>
@@ -130,11 +147,13 @@
       <a href="https://github.com/mitherly/VK-Wave">
         <img src="./assets/pin-VK-Wave.svg" width="100%" alt="VK-Wave" />
       </a>
+      <br><sub>**[код](https://github.com/mitherly/VK-Wave)** · **[релиз](https://github.com/mitherly/VK-Wave/releases/latest)**</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/sweetgram-fork">
         <img src="./assets/pin-sweetgram-fork.svg" width="100%" alt="sweetgram-fork" />
       </a>
+      <br><sub>**[код](https://github.com/mitherly/sweetgram-fork)** · **[релиз](https://github.com/mitherly/sweetgram-fork/releases/latest)**</sub>
     </td>
   </tr>
   <tr>
@@ -142,11 +161,13 @@
       <a href="https://github.com/mitherly/nscan">
         <img src="./assets/pin-nscan.svg" width="100%" alt="nscan" />
       </a>
+      <br><sub>**[код](https://github.com/mitherly/nscan)** · **[релиз](https://github.com/mitherly/nscan/releases/latest)**</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/arsenalsmp">
         <img src="./assets/pin-arsenalsmp.svg" width="100%" alt="arsenalsmp" />
       </a>
+      <br><sub>**[код](https://github.com/mitherly/arsenalsmp)** · **[демо](https://mitherly.github.io/arsenalsmp/)**</sub>
     </td>
   </tr>
 </table>

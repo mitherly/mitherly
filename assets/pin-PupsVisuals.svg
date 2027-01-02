@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="356" height="100" viewBox="0 0 356 100">
-  <rect width="356" height="100" rx="14" fill="#0D1B2A" stroke="#1E3A5F" />
-  <text x="20" y="32" font-family="Segoe UI, Verdana, sans-serif" font-size="15" font-weight="600" fill="#7DD3FC">PupsVisuals</text>
-  <text x="20" y="54" font-family="Segoe UI, Verdana, sans-serif" font-size="12" fill="#C9DCEB">Liquid Glass HUD, GLSL-небо и оптимизация FPS</text>
-  <circle cx="25" cy="83" r="5" fill="#b07219" />
-  <text x="36" y="87" font-family="Segoe UI, Verdana, sans-serif" font-size="11" fill="#7FA8C9">Java</text>
-  <text x="336" y="87" text-anchor="end" font-family="Segoe UI, Verdana, sans-serif" font-size="12" fill="#E3B341">★ 2</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="140" viewBox="0 0 356 140">
+  <rect width="356" height="140" rx="14" fill="#0D1B2A" stroke="#1E3A5F" />
+  <text x="20" y="30" font-family="Segoe UI, Verdana, sans-serif" font-size="15" font-weight="600" fill="#7DD3FC">PupsVisuals</text>
+  <rect x="274" y="14" width="62" height="20" rx="10" fill="#12352B" stroke="#57D394" stroke-opacity="0.45" />
+  <text x="305" y="28" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif" font-size="10" font-weight="600" fill="#57D394">готово</text>
+  <text x="20" y="62" font-family="Segoe UI, Verdana, sans-serif" font-size="12" fill="#C9DCEB">Liquid Glass HUD, GLSL-небо и оптимизация FPS</text>
+  <line x1="20" y1="88" x2="336" y2="88" stroke="#1E3A5F" stroke-width="1" />
+  <circle cx="25" cy="106" r="5" fill="#b07219" />
+  <text x="36" y="110" font-family="Segoe UI, Verdana, sans-serif" font-size="11" fill="#7FA8C9">Java</text>
+  <text x="336" y="110" text-anchor="end" font-family="Segoe UI, Verdana, sans-serif" font-size="12" fill="#E3B341">★ 2</text>
+  <text x="20" y="128" font-family="Segoe UI, Verdana, sans-serif" font-size="11" fill="#7FA8C9">обновлён 2 дек. 2026</text>
+  <text x="336" y="128" text-anchor="end" font-family="Segoe UI, Verdana, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">v2.0.0</text>
 </svg>
