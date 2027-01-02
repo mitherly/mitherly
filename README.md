@@ -58,6 +58,37 @@
 
 </div>
 
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mitherly/Nami-browser/blob/main/docs/screenshots/nami-newtab.png">
+        <img src="./assets/screenshots/nami-newtab.png" width="100%" alt="Nami Browser — новая вкладка" />
+      </a>
+      <br><sub>новая вкладка: часы, приветствие и быстрые закладки</sub>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mitherly/Nami-browser/blob/main/docs/screenshots/nami-ai.png">
+        <img src="./assets/screenshots/nami-ai.png" width="100%" alt="Nami AI в браузере" />
+      </a>
+      <br><sub>Nami AI: вопросы по открытой странице</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mitherly/Nami-browser/blob/main/docs/screenshots/nami-themes.png">
+        <img src="./assets/screenshots/nami-themes.png" width="100%" alt="Настройки темы Nami" />
+      </a>
+      <br><sub>темы оформления и подбор акцента под обои</sub>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mitherly/Nami-browser/blob/main/docs/screenshots/nami-palette.png">
+        <img src="./assets/screenshots/nami-palette.png" width="100%" alt="Командная палитра Ctrl+K" />
+      </a>
+      <br><sub>командная палитра <code>Ctrl+K</code></sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 🧰 tech stack
