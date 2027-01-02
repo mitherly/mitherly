@@ -21,14 +21,14 @@ const LANG_COLORS = {
 };
 const FONT = 'Segoe UI, Verdana, sans-serif';
 
-// curated descriptions for pin cards (English, profile voice)
+// curated descriptions for pin cards (Russian, profile voice)
 const PINS = [
-  { repo: 'Nami-browser', desc: 'Lightweight Windows browser with Nami AI, themes and Discord RPC' },
-  { repo: 'PupsVisuals', desc: 'Liquid Glass HUD, GLSL shader sky and FPS mod for Fabric' },
-  { repo: 'VK-Wave', desc: 'Unofficial desktop client for VK Music built with Electron, featuring Discord RPC' },
-  { repo: 'sweetgram-fork', desc: 'Telegram fork with a signature pink style and a set of custom features' },
-  { repo: 'nscan', desc: 'A simple network scanner inspired by nmap' },
-  { repo: 'arsenalsmp', desc: 'Website for the ArsenalSMP minecraft server' },
+  { repo: 'Nami-browser', desc: 'Лёгкий браузер для Windows с Nami AI и Discord RPC' },
+  { repo: 'PupsVisuals', desc: 'Liquid Glass HUD, GLSL-небо и оптимизация FPS' },
+  { repo: 'VK-Wave', desc: 'Клиент VK Music на Electron с Discord RPC' },
+  { repo: 'sweetgram-fork', desc: 'Форк Telegram в розовом стиле и с авторскими фичами' },
+  { repo: 'nscan', desc: 'Простой сетевой сканер в духе nmap' },
+  { repo: 'arsenalsmp', desc: 'Сайт Minecraft-сервера ArsenalSMP' },
 ];
 
 // ---------- helpers ----------
@@ -130,7 +130,7 @@ mkdirSync(OUT, { recursive: true });
       <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
     </text>
     <text x="425" y="86" text-anchor="middle" font-size="13" letter-spacing="3" fill="#0D1B2A" opacity="0">
-      SELF-TAUGHT · OPEN-SOURCE
+      САМОУЧКА · OPEN-SOURCE
       <animate attributeName="opacity" from="0" to="1" dur="1.2s" begin="0.6s" fill="freeze"/>
     </text>
   </g>
@@ -184,10 +184,10 @@ ${bars.join('\n')}
 
 // ---------- stats card (2x2) ----------
 const statsItems = [
-  { label: 'TOTAL COMMITS', value: `${commits}+` },
-  { label: 'STARS EARNED', value: String(stars) },
-  { label: 'PUBLIC REPOS', value: String(repos.length) },
-  { label: 'FOLLOWERS', value: String(user.followers) },
+  { label: 'ВСЕГО КОММИТОВ', value: `${commits}+` },
+  { label: 'ЗВЁЗДЫ', value: String(stars) },
+  { label: 'ПУБЛИЧНЫЕ РЕПО', value: String(repos.length) },
+  { label: 'ПОДПИСЧИКИ', value: String(user.followers) },
 ];
 {
   const cols = [30, 235], rows = [86, 140];
@@ -197,7 +197,7 @@ const statsItems = [
     <text x="${cols[i % 2]}" y="${rows[Math.floor(i / 2)] + 26}" font-family="${FONT}" font-size="10" letter-spacing="1" fill="${C.muted}">${it.label}</text>`).join('');
   save('stats.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176">
   <rect width="420" height="176" rx="14" fill="${C.bg}" stroke="${C.border}" />
-  <text x="24" y="38" font-family="${FONT}" font-size="15" font-weight="600" fill="${C.title}">${esc(user.login)}'s github stats</text>${items}
+  <text x="24" y="38" font-family="${FONT}" font-size="15" font-weight="600" fill="${C.title}">статистика GitHub · ${esc(user.login)}</text>${items}
 </svg>`);
 }
 
@@ -214,7 +214,7 @@ const statsItems = [
   }).join('');
   save('top-langs.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
   <rect width="${w}" height="${h}" rx="14" fill="${C.bg}" stroke="${C.border}" />
-  <text x="24" y="38" font-family="${FONT}" font-size="15" font-weight="600" fill="${C.title}">top languages</text>${rows}
+  <text x="24" y="38" font-family="${FONT}" font-size="15" font-weight="600" fill="${C.title}">топ языков</text>${rows}
 </svg>`);
 }
 

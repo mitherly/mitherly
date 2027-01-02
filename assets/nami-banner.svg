@@ -71,7 +71,7 @@
     <path d="M5.2 8.4c1.8-2.3 3.6-2.3 5.4 0s3.6 2.3 5.4 0" stroke="#edb197" stroke-opacity="0.72" stroke-width="1.4" stroke-linecap="round"/>
   </g>
 
-  <text x="240" y="178" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="4.2" fill="#8cc6d8">WINDOWS BROWSER · RUST + WEBVIEW2</text>
+  <text x="240" y="178" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="4.2" fill="#8cc6d8">БРАУЗЕР ДЛЯ WINDOWS · RUST + WEBVIEW2</text>
   <text x="236" y="274" font-family="'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-2.5" fill="url(#title)">Nami Browser</text>
   <text x="238" y="334" font-family="'Segoe UI', Arial, sans-serif" font-size="29" fill="#bdc9d9">Лёгкий браузер с Nami AI,</text>
   <text x="238" y="374" font-family="'Segoe UI', Arial, sans-serif" font-size="29" fill="#bdc9d9">темами и рабочими пространствами</text>

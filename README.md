@@ -2,37 +2,37 @@
 
 <img src="./assets/header.svg" width="100%" alt="mitherly" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=15+y%2Fo+self-taught+dev;Python+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Rust;building+Nami+Browser+%F0%9F%9A%80;building+VK-Wave+%E2%9A%A1;forking+the+web%2C+one+repo+at+a+time" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=15%20%D0%BB%D0%B5%D1%82%2C%20%D1%81%D0%B0%D0%BC%D0%BE%D1%83%D1%87%D0%BA%D0%B0;Python%20%C2%B7%20TypeScript%20%C2%B7%20Java%20%C2%B7%20Rust;%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%20Nami%20Browser%20%F0%9F%9A%80;%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%20VK-Wave%20%E2%9A%A1;%D1%84%D0%BE%D1%80%D0%BA%D0%B0%D1%8E%20%D0%B2%D0%B5%D0%B1%2C%20%D0%BE%D0%B4%D0%B8%D0%BD%20%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9%20%D0%B7%D0%B0%20%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%BC" alt="печатающиеся строки обо мне" />
 
-**aka `tyro`** · 15 y/o · Russia 🇷🇺
+**он же `tyro`** · 15 лет · Россия 🇷🇺
 
 [![Telegram](https://img.shields.io/badge/Telegram-tyrofoidslayer-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/tyrofoidslayer)
 ![Discord](https://img.shields.io/badge/Discord-tyro.foidslayer-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 <a href="https://github.com/mitherly?tab=followers">
-  <img src="https://img.shields.io/github/followers/mitherly?style=for-the-badge&logo=github&label=followers&color=38BDF8" alt="followers" />
+  <img src="https://img.shields.io/github/followers/mitherly?style=for-the-badge&logo=github&label=%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%87%D0%B8%D0%BA%D0%B8&color=38BDF8" alt="подписчики" />
 </a>
-<img src="https://img.shields.io/badge/public%20repos-9-7DD3FC?style=for-the-badge&logo=github&logoColor=0D1B2A" alt="repos" />
-<img src="https://img.shields.io/badge/stars-10-E3B341?style=for-the-badge&logo=github&logoColor=0D1B2A" alt="stars" />
+<img src="https://img.shields.io/badge/%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B5%D0%B2-9-7DD3FC?style=for-the-badge&logo=github&logoColor=0D1B2A" alt="публичные репозитории" />
+<img src="https://img.shields.io/badge/%D0%B7%D0%B2%D1%91%D0%B7%D0%B4-10-E3B341?style=for-the-badge&logo=github&logoColor=0D1B2A" alt="звёзды" />
 
 </div>
 
 ---
 
-## ⚡ about me
+## ⚡ обо мне
 
-- 🎂 **15 y/o, self-taught** — started with python and never stopped
-- 🐍 **mid** in `python` · `javascript` · `typescript` — **junior** in `java`, climbing ☕
-- 🦀 **building [Nami Browser](https://github.com/mitherly/Nami-browser)** — a lightweight Windows browser on **Rust + WebView2** with **Nami AI**, themes, extensions and Discord RPC
-- 🛡 into **cybersecurity** — wrote [nscan](https://github.com/mitherly/nscan), a network scanner inspired by nmap
-- 🎮 **game mods** — [PupsVisuals](https://github.com/mitherly/PupsVisuals), a Fabric mod with a Liquid Glass HUD, GLSL shader sky and FPS optimizations
-- 🔀 **open-source enjoyer** — forking projects i love and making them mine (hi, [sweetgram](https://github.com/mitherly/sweetgram-fork))
-- 🌱 currently learning **spring boot** & java backend
-- 💬 ask me about python, flask, electron or rust — i'll talk your ear off
+- 🎂 **15 лет, самоучка** — начал с Python и не остановился
+- 🐍 **средний уровень** в `python` · `javascript` · `typescript` — **начинающий** в `java`, карабкаюсь ☕
+- 🦀 **делаю [Nami Browser](https://github.com/mitherly/Nami-browser)** — лёгкий браузер для Windows на **Rust + WebView2** с **Nami AI**, темами, расширениями и Discord RPC
+- 🛡 интересуюсь **кибербезопасностью** — написал [nscan](https://github.com/mitherly/nscan), сетевой сканер в духе nmap
+- 🎮 **игровые моды** — [PupsVisuals](https://github.com/mitherly/PupsVisuals), мод для Fabric с Liquid Glass HUD, GLSL-небом и оптимизацией FPS
+- 🔀 **люблю open-source** — форкаю проекты, которые мне нравятся, и делаю их своими (привет, [sweetgram](https://github.com/mitherly/sweetgram-fork))
+- 🌱 сейчас учу **Spring Boot** и Java-бэкенд
+- 💬 спрашивайте про Python, Flask, Electron или Rust — могу проговорить вам все уши
 
 ---
 
-## 🚀 featured project · Nami Browser
+## 🚀 избранный проект · Nami Browser
 
 <div align="center">
   <a href="https://github.com/mitherly/Nami-browser">
@@ -40,12 +40,12 @@
   </a>
 
   <a href="https://github.com/mitherly/Nami-browser/releases/latest">
-    <img src="https://img.shields.io/github/v/release/mitherly/Nami-browser?style=for-the-badge&label=release&color=d97757" alt="Nami release" />
+    <img src="https://img.shields.io/github/v/release/mitherly/Nami-browser?style=for-the-badge&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&color=d97757" alt="релиз Nami" />
   </a>
-  <img src="https://img.shields.io/github/downloads/mitherly/Nami-browser/total?style=for-the-badge&color=57d394" alt="Nami downloads" />
+  <img src="https://img.shields.io/github/downloads/mitherly/Nami-browser/total?style=for-the-badge&label=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BA&color=57d394" alt="загрузки Nami" />
   <img src="https://img.shields.io/badge/Rust-2024-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <a href="https://github.com/mitherly/Nami-browser/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/mitherly/Nami-browser?style=for-the-badge&color=6495a8" alt="GPL-3.0" />
+    <img src="https://img.shields.io/github/license/mitherly/Nami-browser?style=for-the-badge&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&color=6495a8" alt="GPL-3.0" />
   </a>
 </div>
 
@@ -53,8 +53,8 @@
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/source-Nami--browser-38BDF8?style=for-the-badge&logo=github&logoColor=0D1B2A)](https://github.com/mitherly/Nami-browser)
-[![Download](https://img.shields.io/badge/download-Nami--Setup.exe-d97757?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mitherly/Nami-browser/releases/latest/download/Nami-Setup.exe)
+[![Исходники](https://img.shields.io/badge/%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8-Nami--browser-38BDF8?style=for-the-badge&logo=github&logoColor=0D1B2A)](https://github.com/mitherly/Nami-browser)
+[![Скачать](https://img.shields.io/badge/%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-Nami--Setup.exe-d97757?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mitherly/Nami-browser/releases/latest/download/Nami-Setup.exe)
 
 </div>
 
@@ -91,26 +91,26 @@
 
 ---
 
-## 🧰 tech stack
+## 🧰 стек технологий
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="stack" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="стек" /></a>
 
-**learning:** ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
+**изучаю:** ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
 ![WebView2](https://img.shields.io/badge/WebView2-2b7a5b?style=flat&logo=microsoftedge&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows11&logoColor=white)
 
 ---
 
-## 🤖 ai-assisted dev
+## 🤖 разработка с ИИ
 
-> i ship faster with ai in the loop — from scaffolding to the final PR
+> с ИИ в контуре пишу быстрее — от черновика до финального пул-реквеста
 
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat&logo=google&logoColor=white)
 ![ZCode](https://img.shields.io/badge/ZCode-0EA5E9?style=flat&logoColor=white)
 
 ---
 
-## 🧩 projects
+## 🧩 проекты
 
 <table>
   <tr>
@@ -151,85 +151,85 @@
   </tr>
 </table>
 
-🔧 also on my profile: [itgram](https://github.com/mitherly/itgram) · [pyfable](https://github.com/mitherly/pyfable)
+🔧 ещё в профиле: [itgram](https://github.com/mitherly/itgram) · [pyfable](https://github.com/mitherly/pyfable)
 
 ---
 
-## 🏙 contribution city
+## 🏙 3D-город контрибуций
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3d contribution graph" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D-граф контрибуций" />
 </div>
 
 ---
 
-## 📊 github stats
+## 📊 статистика GitHub
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/stats.svg" width="100%" alt="stats" /></td>
-    <td width="50%"><img src="https://streak-stats.demolab.com?user=mitherly&hide_border=true&background=0D1B2A&stroke=1E3A5F&ring=38BDF8&fire=7DD3FC&currStreakNum=C9DCEB&sideNums=C9DCEB&currStreakLabel=38BDF8&sideLabels=C9DCEB&dates=8BA3B9" width="100%" alt="streak" /></td>
+    <td width="50%"><img src="./assets/stats.svg" width="100%" alt="статистика" /></td>
+    <td width="50%"><img src="https://streak-stats.demolab.com?user=mitherly&locale=ru&hide_border=true&background=0D1B2A&stroke=1E3A5F&ring=38BDF8&fire=7DD3FC&currStreakNum=C9DCEB&sideNums=C9DCEB&currStreakLabel=38BDF8&sideLabels=C9DCEB&dates=8BA3B9" width="100%" alt="серия контрибуций" /></td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="./assets/top-langs.svg" width="55%" alt="top langs" />
+  <img src="./assets/top-langs.svg" width="55%" alt="топ языков" />
 </div>
 
 ---
 
-## 🧩 extras
+## 🧩 дополнительно
 
 <details>
-<summary>🔧 <b>my setup</b></summary>
+<summary>🔧 <b>мой сетап</b></summary>
 <br>
 
-- **editor + ai**: google antigravity, zcode — ai in the loop, always
-- **os**: windows + terminal (yes, i dev on windows. fight me 😄)
-- **vcs**: git & github all the way
-- **browser**: [Nami Browser](https://github.com/mitherly/Nami-browser) — obviously
+- **редактор + ИИ**: Google Antigravity, ZCode — ИИ в работе всегда
+- **ОС**: Windows + терминал (да, я разрабатываю на Windows — попробуй поспорь 😄)
+- **система контроля версий**: Git и GitHub до конца
+- **браузер**: [Nami Browser](https://github.com/mitherly/Nami-browser) — а как иначе
 
 </details>
 
 <details>
-<summary>🥚 <b>fun facts</b></summary>
+<summary>🥚 <b>факты</b></summary>
 <br>
 
-- wrote my own **network scanner** (nscan) instead of just using nmap
-- forked **telegram** and turned it pink — sweetgram
-- built a whole **desktop client for VK Music** so my discord rich presence snitches what i'm listening to ([VK-Wave](https://github.com/mitherly/VK-Wave))
-- built my own **browser** in Rust because why not — [Nami Browser](https://github.com/mitherly/Nami-browser)
+- написал собственный **сетевой сканер** (nscan), вместо того чтобы просто пользоваться nmap
+- форкнул **Telegram** и перекрасил его в розовый — sweetgram
+- собрал целый **десктопный клиент для VK Music**, чтобы мой Discord Rich Presence рассказывал, что я слушаю ([VK-Wave](https://github.com/mitherly/VK-Wave))
+- собрал собственный **браузер** на Rust, потому что почему бы и нет — [Nami Browser](https://github.com/mitherly/Nami-browser)
 
 </details>
 
 ---
 
 <div align="center">
-  <img src="./assets/equalizer.svg" width="62%" alt="equalizer" />
+  <img src="./assets/equalizer.svg" width="62%" alt="эквалайзер" />
 
-  **🎧 on repeat: [VK-Wave](https://github.com/mitherly/VK-Wave) — my own vk music client**
+  **🎧 на повторе: [VK-Wave](https://github.com/mitherly/VK-Wave) — мой собственный клиент VK Music**
 
 </div>
 
 ---
 
-## 📫 reach me
+## 📫 связаться со мной
 
 <div align="center">
 
 [![Telegram](https://img.shields.io/badge/Telegram-tyrofoidslayer-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/tyrofoidslayer)
 ![Discord](https://img.shields.io/badge/Discord-tyro.foidslayer-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
-`discord: tyro.foidslayer` — copy, don't type 😅
+`discord: tyro.foidslayer` — скопируй, не набирай вручную 😅
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mitherly&color=38BDF8&style=flat-square&label=profile+views" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=mitherly&color=38BDF8&style=flat-square&label=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F" alt="просмотры профиля" />
 </div>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="подвал" />
 </div>
