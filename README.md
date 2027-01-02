@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="mitherly" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header.svg" width="100%" alt="mitherly" />
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=15%20%D0%BB%D0%B5%D1%82%2C%20%D1%81%D0%B0%D0%BC%D0%BE%D1%83%D1%87%D0%BA%D0%B0;Python%20%C2%B7%20TypeScript%20%C2%B7%20Java%20%C2%B7%20Rust;%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%20Nami%20Browser%20%F0%9F%9A%80;%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%20VK-Wave%20%E2%9A%A1;%D1%84%D0%BE%D1%80%D0%BA%D0%B0%D1%8E%20%D0%B2%D0%B5%D0%B1%2C%20%D0%BE%D0%B4%D0%B8%D0%BD%20%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9%20%D0%B7%D0%B0%20%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%BC" alt="печатающиеся строки обо мне" />
 
@@ -32,11 +35,24 @@
 
 ---
 
+## 🗺 таймлайн
+
+| Год | Что было |
+|:---:|:---|
+| **2025** | начал кодить на Python — первые эксперименты, скрипты и проекты |
+| **2026** | VK-Wave, sweetgram, nscan, PupsVisuals, ArsenalSMP, itgram и pyfable |
+| **2027** | Nami Browser v0.1.0 — собственный браузер на Rust + WebView2 с Nami AI |
+
+---
+
 ## ⏳ сейчас
 
 <div align="center">
   <a href="https://github.com/mitherly/Nami-browser">
-    <img src="./assets/now.svg" width="100%" alt="Сейчас: Nami Browser — последний релиз и последний коммит" />
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
+      <img src="./assets/now.svg" width="100%" alt="Сейчас: Nami Browser — последний релиз и последний коммит" />
+    </picture>
   </a>
 </div>
 
@@ -46,7 +62,10 @@
 
 <div align="center">
   <a href="https://github.com/mitherly/Nami-browser">
-    <img src="./assets/nami-banner.svg" width="100%" alt="Nami Browser" />
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/nami-banner-light.svg" />
+      <img src="./assets/nami-banner.svg" width="100%" alt="Nami Browser" />
+    </picture>
   </a>
 
   <a href="https://github.com/mitherly/Nami-browser/releases/latest">
@@ -69,7 +88,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/screenshots/nami-demo.gif" width="100%" alt="GIF-демо Nami Browser: новая вкладка, Nami AI, темы и командная палитра" />
+  <img src="./assets/screenshots/nami-demo.gif" width="100%" alt="GIF-демо Nami Browser: новая вкладка, Nami AI, темы, командная палитра и Discord Rich Presence" />
   <br><sub>анимированный тур по возможностям Nami Browser</sub>
 </div>
 
@@ -108,7 +127,12 @@
 
 ## 🧰 стек технологий
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="стек" /></a>
+<a href="https://skillicons.dev">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="стек" />
+  </picture>
+</a>
 
 **изучаю:** ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
 ![WebView2](https://img.shields.io/badge/WebView2-2b7a5b?style=flat&logo=microsoftedge&logoColor=white)
@@ -131,13 +155,19 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/mitherly/Nami-browser">
-        <img src="./assets/pin-Nami-browser.svg" width="100%" alt="Nami-browser" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pin-Nami-browser-light.svg" />
+          <img src="./assets/pin-Nami-browser.svg" width="100%" alt="Nami-browser" />
+        </picture>
       </a>
       <br><sub>**[код](https://github.com/mitherly/Nami-browser)** · **[релиз](https://github.com/mitherly/Nami-browser/releases/latest)**</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/PupsVisuals">
-        <img src="./assets/pin-PupsVisuals.svg" width="100%" alt="PupsVisuals" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pin-PupsVisuals-light.svg" />
+          <img src="./assets/pin-PupsVisuals.svg" width="100%" alt="PupsVisuals" />
+        </picture>
       </a>
       <br><sub>**[код](https://github.com/mitherly/PupsVisuals)** · **[релиз](https://github.com/mitherly/PupsVisuals/releases/latest)**</sub>
     </td>
@@ -145,13 +175,19 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/mitherly/VK-Wave">
-        <img src="./assets/pin-VK-Wave.svg" width="100%" alt="VK-Wave" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pin-VK-Wave-light.svg" />
+          <img src="./assets/pin-VK-Wave.svg" width="100%" alt="VK-Wave" />
+        </picture>
       </a>
       <br><sub>**[код](https://github.com/mitherly/VK-Wave)** · **[релиз](https://github.com/mitherly/VK-Wave/releases/latest)**</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/sweetgram-fork">
-        <img src="./assets/pin-sweetgram-fork.svg" width="100%" alt="sweetgram-fork" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pin-sweetgram-fork-light.svg" />
+          <img src="./assets/pin-sweetgram-fork.svg" width="100%" alt="sweetgram-fork" />
+        </picture>
       </a>
       <br><sub>**[код](https://github.com/mitherly/sweetgram-fork)** · **[релиз](https://github.com/mitherly/sweetgram-fork/releases/latest)**</sub>
     </td>
@@ -159,13 +195,19 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/mitherly/nscan">
-        <img src="./assets/pin-nscan.svg" width="100%" alt="nscan" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pin-nscan-light.svg" />
+          <img src="./assets/pin-nscan.svg" width="100%" alt="nscan" />
+        </picture>
       </a>
       <br><sub>**[код](https://github.com/mitherly/nscan)** · **[релиз](https://github.com/mitherly/nscan/releases/latest)**</sub>
     </td>
     <td width="50%">
       <a href="https://github.com/mitherly/arsenalsmp">
-        <img src="./assets/pin-arsenalsmp.svg" width="100%" alt="arsenalsmp" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pin-arsenalsmp-light.svg" />
+          <img src="./assets/pin-arsenalsmp.svg" width="100%" alt="arsenalsmp" />
+        </picture>
       </a>
       <br><sub>**[код](https://github.com/mitherly/arsenalsmp)** · **[демо](https://mitherly.github.io/arsenalsmp/)**</sub>
     </td>
@@ -179,7 +221,10 @@
 ## 🏙 3D-город контрибуций
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D-граф контрибуций" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+    <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D-граф контрибуций" />
+  </picture>
 </div>
 
 ---
@@ -188,13 +233,22 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/stats.svg" width="100%" alt="статистика" /></td>
-    <td width="50%"><img src="https://streak-stats.demolab.com?user=mitherly&locale=ru&hide_border=true&background=0D1B2A&stroke=1E3A5F&ring=38BDF8&fire=7DD3FC&currStreakNum=C9DCEB&sideNums=C9DCEB&currStreakLabel=38BDF8&sideLabels=C9DCEB&dates=8BA3B9" width="100%" alt="серия контрибуций" /></td>
+    <td width="50%"><picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+      <img src="./assets/stats.svg" width="100%" alt="статистика" />
+    </picture></td>
+    <td width="50%"><picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=mitherly&locale=ru&hide_border=true&background=F4FAFF&stroke=CFE7F7&ring=0284C7&fire=38BDF8&currStreakNum=0B2239&sideNums=1E3A52&currStreakLabel=0369A1&sideLabels=587A94&dates=587A94" />
+      <img src="https://streak-stats.demolab.com?user=mitherly&locale=ru&hide_border=true&background=0D1B2A&stroke=1E3A5F&ring=38BDF8&fire=7DD3FC&currStreakNum=C9DCEB&sideNums=C9DCEB&currStreakLabel=38BDF8&sideLabels=C9DCEB&dates=8BA3B9" width="100%" alt="серия контрибуций" />
+    </picture></td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="./assets/top-langs.svg" width="55%" alt="топ языков" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+    <img src="./assets/top-langs.svg" width="55%" alt="топ языков" />
+  </picture>
 </div>
 
 ---
@@ -226,7 +280,10 @@
 ---
 
 <div align="center">
-  <img src="./assets/equalizer.svg" width="62%" alt="эквалайзер" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/equalizer-light.svg" />
+    <img src="./assets/equalizer.svg" width="62%" alt="эквалайзер" />
+  </picture>
 
   **🎧 на повторе: [VK-Wave](https://github.com/mitherly/VK-Wave) — мой собственный клиент VK Music**
 
@@ -252,5 +309,8 @@
 </div>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="подвал" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer.svg" width="100%" alt="подвал" />
+  </picture>
 </div>
