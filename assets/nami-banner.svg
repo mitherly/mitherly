@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="0.56" stop-color="#111821"/>
+      <stop offset="1" stop-color="#1b1418"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 90) rotate(35) scale(620 480)">
+      <stop stop-color="#6495a8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#6495a8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1370 650) rotate(-30) scale(560 430)">
+      <stop stop-color="#d97757" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#d97757" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.055"/>
+    </pattern>
+    <linearGradient id="logoBg" x1="96" y1="124" x2="208" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a2d37"/>
+      <stop offset="1" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="title" x1="238" y1="200" x2="560" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b8d7e5"/>
+    </linearGradient>
+    <linearGradient id="accentWave" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0a17f"/>
+      <stop offset="1" stop-color="#d97757"/>
+    </linearGradient>
+    <linearGradient id="winBg" x1="860" y1="110" x2="1520" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19212c"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="tabActive" x1="872" y1="124" x2="1014" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#283443"/>
+      <stop offset="1" stop-color="#202a37"/>
+    </linearGradient>
+    <linearGradient id="newtabWall" x1="860" y1="216" x2="1290" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1d3240"/>
+      <stop offset="0.55" stop-color="#172430"/>
+      <stop offset="1" stop-color="#11161e"/>
+    </linearGradient>
+    <linearGradient id="aiPanel" x1="1290" y1="216" x2="1520" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111823"/>
+      <stop offset="1" stop-color="#0c1118"/>
+    </linearGradient>
+    <linearGradient id="waveDecor" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#6495a8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6495a8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="780" y="50" width="820" height="700" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#000000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="winClip">
+      <rect x="860" y="110" width="660" height="540" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#bg)"/>
+  <rect width="1600" height="760" fill="url(#glowTeal)"/>
+  <rect width="1600" height="760" fill="url(#glowOrange)"/>
+  <rect width="1600" height="760" fill="url(#dots)"/>
+  <rect x="24" y="24" width="1552" height="712" rx="38" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- Left: brand -->
+  <rect x="96" y="124" width="112" height="112" rx="30" fill="url(#logoBg)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <g transform="translate(96 142) scale(4.6667)">
+    <path d="M2.8 14.2c2.1-3.2 4.2-3.2 6.3 0s4.2 3.2 6.3 0 4.2-3.2 6.3 0" stroke="url(#accentWave)" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M5.2 8.4c1.8-2.3 3.6-2.3 5.4 0s3.6 2.3 5.4 0" stroke="#edb197" stroke-opacity="0.72" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <text x="240" y="178" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="4.2" fill="#8cc6d8">WINDOWS BROWSER · RUST + WEBVIEW2</text>
+  <text x="236" y="274" font-family="'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-2.5" fill="url(#title)">Nami Browser</text>
+  <text x="238" y="334" font-family="'Segoe UI', Arial, sans-serif" font-size="29" fill="#bdc9d9">Лёгкий браузер с Nami AI,</text>
+  <text x="238" y="374" font-family="'Segoe UI', Arial, sans-serif" font-size="29" fill="#bdc9d9">темами и рабочими пространствами</text>
+
+  <!-- Feature pills -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600">
+    <rect x="238" y="424" width="166" height="42" rx="21" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.13"/>
+    <text x="321" y="451" text-anchor="middle" fill="#cfdae8">Rust + WebView2</text>
+    <rect x="414" y="424" width="104" height="42" rx="21" fill="#8cc6d8" fill-opacity="0.1" stroke="#8cc6d8" stroke-opacity="0.35"/>
+    <text x="466" y="451" text-anchor="middle" fill="#a9d8e8">Nami AI</text>
+    <rect x="528" y="424" width="136" height="42" rx="21" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.13"/>
+    <text x="596" y="451" text-anchor="middle" fill="#cfdae8">Discord RPC</text>
+    <rect x="674" y="424" width="140" height="42" rx="21" fill="#d97757" fill-opacity="0.11" stroke="#d97757" stroke-opacity="0.38"/>
+    <text x="744" y="451" text-anchor="middle" fill="#efb092">Темы и обои</text>
+  </g>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="238" y="548" width="236" height="56" rx="14" fill="#d97757"/>
+    <text x="356" y="583" text-anchor="middle" font-size="21" font-weight="700" fill="#17110f">Скачать релиз</text>
+    <rect x="490" y="548" width="176" height="56" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.17"/>
+    <text x="578" y="583" text-anchor="middle" font-size="20" font-weight="600" fill="#d8e2ee">GitHub</text>
+    <text x="240" y="662" font-size="17" fill="#7e8b9d">v0.1.0  ·  Windows 10/11 x64  ·  GPL-3.0</text>
+  </g>
+
+  <!-- Right: browser window mockup -->
+  <g filter="url(#shadow)">
+    <rect x="860" y="110" width="660" height="540" rx="22" fill="url(#winBg)" stroke="#3a4859" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#winClip)">
+    <!-- Title/tab bar -->
+    <rect x="860" y="110" width="660" height="54" fill="#171e28"/>
+    <rect x="860" y="163" width="660" height="1" fill="#2b3646"/>
+    <rect x="872" y="123" width="142" height="32" rx="10" fill="url(#tabActive)" stroke="#3a4859"/>
+    <g transform="translate(884 132) scale(0.58)">
+      <path d="M2.8 14.2c2.1-3.2 4.2-3.2 6.3 0s4.2 3.2 6.3 0 4.2-3.2 6.3 0" stroke="#e59373" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M5.2 8.4c1.8-2.3 3.6-2.3 5.4 0s3.6 2.3 5.4 0" stroke="#edb197" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <text x="918" y="143" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#e6edf7">Новая вкладка</text>
+    <text x="1034" y="143" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#8795a9">GitHub</text>
+    <text x="1142" y="143" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#8795a9">YouTube</text>
+    <path d="M871 130l6 6M877 130l-6 6" stroke="#758397" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M1468 138h12" stroke="#758397" stroke-width="1.4" stroke-linecap="round"/>
+    <rect x="1484" y="132" width="10" height="10" rx="2" stroke="#758397" stroke-width="1.3"/>
+    <path d="M1502 132l9 9M1511 132l-9 9" stroke="#758397" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Toolbar -->
+    <rect x="860" y="164" width="660" height="52" fill="#141b24"/>
+    <rect x="860" y="215" width="660" height="1" fill="#243040"/>
+    <g stroke="#8d9cb0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M892 183l-6 6 6 6"/>
+      <path d="M914 183l6 6-6 6" stroke-opacity="0.45"/>
+      <path d="M944 183a8 8 0 1 1-2.4 5.6"/>
+      <path d="M944 178v5.5h-5.5"/>
+    </g>
+    <rect x="972" y="173" width="414" height="34" rx="11" fill="#0c1118" stroke="#2c3848"/>
+    <circle cx="991" cy="190" r="4.5" stroke="#5fd0a1" stroke-width="1.5"/>
+    <text x="1004" y="194" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#9bacbf">nami://newtab</text>
+    <path d="M1348 183l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2-4.5-4.4 6.2-.9z" stroke="#d97757" stroke-width="1.3" stroke-linejoin="round"/>
+    <rect x="1376" y="173" width="100" height="34" rx="10" fill="#1c303d" stroke="#527e91"/>
+    <path d="M1394 182l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#9fd5e7"/>
+    <text x="1405" y="194" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#9fd5e7">Nami AI</text>
+
+    <!-- New tab content -->
+    <rect x="860" y="216" width="430" height="434" fill="url(#newtabWall)"/>
+    <circle cx="955" cy="560" r="190" fill="#6495a8" fill-opacity="0.1"/>
+    <circle cx="1210" cy="300" r="140" fill="#d97757" fill-opacity="0.07"/>
+    <path d="M860 520c58-34 94-34 152 0s94 34 152 0 94-34 152 0" stroke="url(#waveDecor)" stroke-width="2"/>
+    <path d="M860 548c58-34 94-34 152 0s94 34 152 0 94-34 152 0" stroke="url(#waveDecor)" stroke-width="1.5" opacity="0.55"/>
+
+    <text x="1075" y="304" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="47" font-weight="300" fill="#f2f6fb" letter-spacing="1.5">21:48</text>
+    <text x="1075" y="332" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#b6c6d7">Добро пожаловать в Nami</text>
+
+    <rect x="930" y="356" width="290" height="36" rx="18" fill="#0d141c" fill-opacity="0.86" stroke="#375064"/>
+    <circle cx="952" cy="374" r="5" stroke="#7ea7b8" stroke-width="1.5"/>
+    <path d="M956 378l4.5 4.5" stroke="#7ea7b8" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="972" y="378" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#7e91a5">Поиск или адрес сайта…</text>
+
+    <!-- Quick bookmarks -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#a9bbcc" text-anchor="middle">
+      <rect x="934" y="424" width="54" height="54" rx="14" fill="#1c2b38" stroke="#31475a"/>
+      <text x="961" y="456" font-size="18" font-weight="700" fill="#e8edf5">Я</text>
+      <text x="961" y="498">Яндекс</text>
+
+      <rect x="1008" y="424" width="54" height="54" rx="14" fill="#1c2b38" stroke="#31475a"/>
+      <text x="1035" y="455" font-size="14" font-weight="700" fill="#e8edf5">GH</text>
+      <text x="1035" y="498">GitHub</text>
+
+      <rect x="1082" y="424" width="54" height="54" rx="14" fill="#2a2226" stroke="#49353a"/>
+      <path d="M1099 444l20 7-20 7z" fill="#e57b6d"/>
+      <text x="1109" y="498">YouTube</text>
+
+      <rect x="1156" y="424" width="54" height="54" rx="14" fill="#1c2b38" stroke="#31475a"/>
+      <text x="1183" y="455" font-size="14" font-weight="700" fill="#e8edf5">W</text>
+      <text x="1183" y="498">Википедия</text>
+    </g>
+
+    <!-- AI panel -->
+    <rect x="1290" y="216" width="230" height="434" fill="url(#aiPanel)"/>
+    <rect x="1290" y="216" width="1" height="434" fill="#263343"/>
+    <g transform="translate(1304 234)">
+      <circle cx="13" cy="13" r="12" fill="#213a48" stroke="#548298"/>
+      <path d="M13 5l2 5.2 5.2 2-5.2 2-2 5.2-2-5.2-5.2-2 5.2-2z" fill="#a5d7e8"/>
+      <text x="34" y="12" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#eef4fb">Nami AI</text>
+      <text x="34" y="27" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" fill="#7f93a8">Pollinations · openai</text>
+    </g>
+    <rect x="1304" y="278" width="202" height="1" fill="#273545"/>
+
+    <rect x="1306" y="296" width="166" height="46" rx="11" fill="#223445" stroke="#344c60"/>
+    <text x="1318" y="315" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#dbe7f4">Перескажи видео с YouTube</text>
+    <text x="1318" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#a9bfd4">кратко и с таймкодами</text>
+
+    <rect x="1322" y="354" width="182" height="118" rx="12" fill="#172434" stroke="#2a4054"/>
+    <circle cx="1322" cy="370" r="6" fill="#e59373" opacity="0"/>
+    <text x="1334" y="375" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9fd5e7">Главная мысль</text>
+    <rect x="1334" y="386" width="154" height="5" rx="2.5" fill="#6e859c" fill-opacity="0.55"/>
+    <rect x="1334" y="398" width="138" height="5" rx="2.5" fill="#6e859c" fill-opacity="0.4"/>
+    <rect x="1334" y="416" width="154" height="5" rx="2.5" fill="#6e859c" fill-opacity="0.55"/>
+    <rect x="1334" y="428" width="112" height="5" rx="2.5" fill="#6e859c" fill-opacity="0.4"/>
+    <rect x="1334" y="446" width="94" height="14" rx="7" fill="#203b4b" stroke="#386178"/>
+    <text x="1342" y="456" font-family="'Segoe UI', Arial, sans-serif" font-size="8.5" fill="#9fd5e7">02:14 — вступление</text>
+
+    <rect x="1306" y="536" width="102" height="26" rx="13" fill="#1f3947" stroke="#4c7d91"/>
+    <text x="1357" y="553" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="9.3" fill="#a9dbea">Видео YouTube</text>
+
+    <rect x="1304" y="592" width="200" height="40" rx="11" fill="#0b1118" stroke="#2c3f52"/>
+    <text x="1316" y="617" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#71869c">Спросите Nami AI…</text>
+    <circle cx="1485" cy="612" r="12" fill="#d97757"/>
+    <path d="M1479 612h12M1487 608l4 4-4 4" stroke="#17110f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="860" y="110" width="660" height="540" rx="22" stroke="#3b4a5c" stroke-width="1.5"/>
+
+  <!-- Small floating badge -->
+  <g filter="url(#shadow)">
+    <rect x="774" y="588" width="238" height="50" rx="15" fill="#121a24" stroke="#314153"/>
+    <circle cx="798" cy="613" r="7" fill="#57d394"/>
+    <text x="814" y="611" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#edf4fb">Discord Rich Presence</text>
+    <text x="814" y="626" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="#8fa2b6">Website · GitHub</text>
+  </g>
+</svg>

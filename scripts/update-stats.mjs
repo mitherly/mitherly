@@ -1,5 +1,6 @@
 // Generates sky-blue SVG cards (stats, top-langs, repo pins) into assets/
-// Usage: node scripts/update-stats.mjs   (requires gh CLI, authed as mitherly)
+// Usage: node scripts/update-stats.mjs
+// Uses GITHUB_TOKEN if set, otherwise tries Git Credential Manager.
 import { execFileSync } from 'node:child_process';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -16,12 +17,14 @@ const C = {
 const LANG_COLORS = {
   JavaScript: '#f1e05a', TypeScript: '#3178c6', Python: '#3572a5',
   Java: '#b07219', HTML: '#e34c26', CSS: '#663399', Shell: '#89e051',
-  Go: '#00ADD8', Kotlin: '#A97BFF', C: '#555555', 'C++': '#f34b7d',
+  Rust: '#dea584', Go: '#00ADD8', Kotlin: '#A97BFF', C: '#555555', 'C++': '#f34b7d',
 };
 const FONT = 'Segoe UI, Verdana, sans-serif';
 
 // curated descriptions for pin cards (English, profile voice)
 const PINS = [
+  { repo: 'Nami-browser', desc: 'Lightweight Windows browser with Nami AI, themes and Discord RPC' },
+  { repo: 'PupsVisuals', desc: 'Liquid Glass HUD, GLSL shader sky and FPS mod for Fabric' },
   { repo: 'VK-Wave', desc: 'Unofficial desktop client for VK Music built with Electron, featuring Discord RPC' },
   { repo: 'sweetgram-fork', desc: 'Telegram fork with a signature pink style and a set of custom features' },
   { repo: 'nscan', desc: 'A simple network scanner inspired by nmap' },
@@ -29,8 +32,29 @@ const PINS = [
 ];
 
 // ---------- helpers ----------
-const api = (path) => JSON.parse(execFileSync('gh', ['api', path], { encoding: 'utf8' }));
-const apiI = (path) => execFileSync('gh', ['api', '-i', path], { encoding: 'utf8' });
+let token = process.env.GITHUB_TOKEN || '';
+if (!token) {
+  try {
+    const cred = execFileSync('git', ['credential', 'fill'], {
+      input: 'protocol=https\nhost=github.com\n\n',
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'ignore'],
+    });
+    const line = cred.split(/\r?\n/).find((l) => l.startsWith('password='));
+    if (line) token = line.slice('password='.length);
+  } catch { /* public API still works without token */ }
+}
+const githubHeaders = {
+  Accept: 'application/vnd.github+json',
+  'User-Agent': 'mitherly-profile-stats',
+  ...(token ? { Authorization: `Bearer ${token}` } : {}),
+};
+const apiResponse = (path) => fetch(`https://api.github.com${path}`, { headers: githubHeaders });
+const api = async (path) => {
+  const res = await apiResponse(path);
+  if (!res.ok) throw new Error(`GitHub API ${res.status}: ${path}`);
+  return res.json();
+};
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const wrap = (text, max) => {
@@ -48,27 +72,29 @@ const save = (name, svg) => { writeFileSync(join(OUT, name), svg); console.log('
 
 // ---------- data ----------
 console.log('fetching github data...');
-const user = api('/users/mitherly');
-const repos = api(`/users/${user.login}/repos?per_page=100`);
+const user = await api('/users/mitherly');
+const repos = await api(`/users/${user.login}/repos?per_page=100`);
 
 let stars = 0;
 for (const r of repos) stars += r.stargazers_count;
 
 let commits = 0;
 for (const r of repos) {
-  const raw = apiI(`/repos/${user.login}/${r.name}/commits?per_page=1&author=${user.login}`);
-  const m = raw.match(/page=(\d+)>; rel="last"/);
-  const n = m ? +m[1] : (raw.includes('"sha"') ? 1 : 0);
-  commits += n;
+  const res = await apiResponse(`/repos/${user.login}/${r.name}/commits?per_page=1&author=${user.login}`);
+  if (!res.ok) continue;
+  const link = res.headers.get('link') || '';
+  const m = link.match(/[?&]page=(\d+)>; rel="last"/);
+  commits += m ? +m[1] : 1;
 }
 
-// top languages by bytes across own repos (forks + profile repo excluded,
-// same as github-readme-stats default)
+// top languages by bytes across own repos (forks + profile repo excluded;
+// the huge sweetgram Telegram fork is excluded so stats reflect original code)
+const LANG_EXCLUDE = new Set(['sweetgram-fork']);
 const langBytes = {};
 for (const r of repos) {
-  if (r.fork || r.name === user.login) continue;
+  if (r.fork || r.name === user.login || LANG_EXCLUDE.has(r.name)) continue;
   try {
-    const langs = api(`/repos/${user.login}/${r.name}/languages`);
+    const langs = await api(`/repos/${user.login}/${r.name}/languages`);
     for (const [k, v] of Object.entries(langs)) langBytes[k] = (langBytes[k] || 0) + v;
   } catch { /* repo without languages */ }
 }

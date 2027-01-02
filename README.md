@@ -2,12 +2,18 @@
 
 <img src="./assets/header.svg" width="100%" alt="mitherly" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=15+y%2Fo+self-taught+developer;Python+%C2%B7+TypeScript+%C2%B7+JavaScript+%C2%B7+Java;building+VK-Wave+%E2%9A%A1;forking+the+web%2C+one+repo+at+a+time" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=15+y%2Fo+self-taught+dev;Python+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Rust;building+Nami+Browser+%F0%9F%9A%80;building+VK-Wave+%E2%9A%A1;forking+the+web%2C+one+repo+at+a+time" alt="typing" />
 
 **aka `tyro`** · 15 y/o · Russia 🇷🇺
 
 [![Telegram](https://img.shields.io/badge/Telegram-tyrofoidslayer-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/tyrofoidslayer)
 ![Discord](https://img.shields.io/badge/Discord-tyro.foidslayer-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+<a href="https://github.com/mitherly?tab=followers">
+  <img src="https://img.shields.io/github/followers/mitherly?style=for-the-badge&logo=github&label=followers&color=38BDF8" alt="followers" />
+</a>
+<img src="https://img.shields.io/badge/public%20repos-9-7DD3FC?style=for-the-badge&logo=github&logoColor=0D1B2A" alt="repos" />
+<img src="https://img.shields.io/badge/stars-10-E3B341?style=for-the-badge&logo=github&logoColor=0D1B2A" alt="stars" />
 
 </div>
 
@@ -17,18 +23,50 @@
 
 - 🎂 **15 y/o, self-taught** — started with python and never stopped
 - 🐍 **mid** in `python` · `javascript` · `typescript` — **junior** in `java`, climbing ☕
+- 🦀 **building [Nami Browser](https://github.com/mitherly/Nami-browser)** — a lightweight Windows browser on **Rust + WebView2** with **Nami AI**, themes, extensions and Discord RPC
 - 🛡 into **cybersecurity** — wrote [nscan](https://github.com/mitherly/nscan), a network scanner inspired by nmap
+- 🎮 **game mods** — [PupsVisuals](https://github.com/mitherly/PupsVisuals), a Fabric mod with a Liquid Glass HUD, GLSL shader sky and FPS optimizations
 - 🔀 **open-source enjoyer** — forking projects i love and making them mine (hi, [sweetgram](https://github.com/mitherly/sweetgram-fork))
 - 🌱 currently learning **spring boot** & java backend
-- 💬 ask me about python, flask or electron — i'll talk your ear off
+- 💬 ask me about python, flask, electron or rust — i'll talk your ear off
+
+---
+
+## 🚀 featured project · Nami Browser
+
+<div align="center">
+  <a href="https://github.com/mitherly/Nami-browser">
+    <img src="./assets/nami-banner.svg" width="100%" alt="Nami Browser" />
+  </a>
+
+  <a href="https://github.com/mitherly/Nami-browser/releases/latest">
+    <img src="https://img.shields.io/github/v/release/mitherly/Nami-browser?style=for-the-badge&label=release&color=d97757" alt="Nami release" />
+  </a>
+  <img src="https://img.shields.io/github/downloads/mitherly/Nami-browser/total?style=for-the-badge&color=57d394" alt="Nami downloads" />
+  <img src="https://img.shields.io/badge/Rust-2024-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <a href="https://github.com/mitherly/Nami-browser/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/mitherly/Nami-browser?style=for-the-badge&color=6495a8" alt="GPL-3.0" />
+  </a>
+</div>
+
+> **Nami** — лёгкий браузер для Windows на Rust + WebView2: Nami AI с Pollinations и своим API, темы Sumi/Kiri/Sakura Night/Washi, сплит-экран, командная палитра `Ctrl+K`, мини-плеер YouTube, Nami Lens, расширения Chrome и Discord Rich Presence с кнопкой Website.
+
+<div align="center">
+
+[![Repo](https://img.shields.io/badge/source-Nami--browser-38BDF8?style=for-the-badge&logo=github&logoColor=0D1B2A)](https://github.com/mitherly/Nami-browser)
+[![Download](https://img.shields.io/badge/download-Nami--Setup.exe-d97757?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mitherly/Nami-browser/releases/latest/download/Nami-Setup.exe)
+
+</div>
 
 ---
 
 ## 🧰 tech stack
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,java,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="stack" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,java,rust,html,css,flask,fastapi,nodejs,electron,git,github,npm&theme=dark" alt="stack" /></a>
 
 **learning:** ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
+![WebView2](https://img.shields.io/badge/WebView2-2b7a5b?style=flat&logo=microsoftedge&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows11&logoColor=white)
 
 ---
 
@@ -41,33 +79,41 @@
 
 ---
 
-## 🚀 projects
-
-![latest release](https://img.shields.io/github/v/release/mitherly/VK-Wave?style=flat&label=VK-Wave&labelColor=0D1B2A&color=38BDF8)
-![stars](https://img.shields.io/github/stars/mitherly/VK-Wave?style=flat&label=stars&labelColor=0D1B2A&color=7DD3FC)
-![code size](https://img.shields.io/github/languages/code-size/mitherly/VK-Wave?style=flat&label=size&labelColor=0D1B2A&color=C9DCEB)
+## 🧩 projects
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/mitherly/VK-Wave" align="center">
+      <a href="https://github.com/mitherly/Nami-browser">
+        <img src="./assets/pin-Nami-browser.svg" width="100%" alt="Nami-browser" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mitherly/PupsVisuals">
+        <img src="./assets/pin-PupsVisuals.svg" width="100%" alt="PupsVisuals" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mitherly/VK-Wave">
         <img src="./assets/pin-VK-Wave.svg" width="100%" alt="VK-Wave" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/mitherly/sweetgram-fork" align="center">
+      <a href="https://github.com/mitherly/sweetgram-fork">
         <img src="./assets/pin-sweetgram-fork.svg" width="100%" alt="sweetgram-fork" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/mitherly/nscan" align="center">
+      <a href="https://github.com/mitherly/nscan">
         <img src="./assets/pin-nscan.svg" width="100%" alt="nscan" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/mitherly/arsenalsmp" align="center">
+      <a href="https://github.com/mitherly/arsenalsmp">
         <img src="./assets/pin-arsenalsmp.svg" width="100%" alt="arsenalsmp" />
       </a>
     </td>
@@ -110,6 +156,7 @@
 - **editor + ai**: google antigravity, zcode — ai in the loop, always
 - **os**: windows + terminal (yes, i dev on windows. fight me 😄)
 - **vcs**: git & github all the way
+- **browser**: [Nami Browser](https://github.com/mitherly/Nami-browser) — obviously
 
 </details>
 
@@ -120,6 +167,7 @@
 - wrote my own **network scanner** (nscan) instead of just using nmap
 - forked **telegram** and turned it pink — sweetgram
 - built a whole **desktop client for VK Music** so my discord rich presence snitches what i'm listening to ([VK-Wave](https://github.com/mitherly/VK-Wave))
+- built my own **browser** in Rust because why not — [Nami Browser](https://github.com/mitherly/Nami-browser)
 
 </details>
 
