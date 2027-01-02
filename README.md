@@ -125,6 +125,32 @@
 
 ---
 
+## 📥 установка Nami
+
+- **Требования:** Windows 10/11 x64 и Microsoft Edge WebView2 Runtime (установщик поставит его сам при необходимости).
+- **Установщик:** [Nami-Setup.exe](https://github.com/mitherly/Nami-browser/releases/latest/download/Nami-Setup.exe) — ярлыки, автозапуск, регистрация в Windows и выбор темы.
+- **Portable:** [nami.exe](https://github.com/mitherly/Nami-browser/releases/latest/download/nami.exe) — запуск без установки.
+- **SmartScreen:** файлы пока без цифровой подписи — если Windows покажет предупреждение, нажми **«Подробнее» → «Выполнить в любом случае»**.
+- **Проверка SHA-256:** `Get-FileHash .\Nami-Setup.exe -Algorithm SHA256`
+  - `Nami-Setup.exe` — `EB8B65815F74948798F55D35DF73CFB9C7C35129C55FB04D01C0E300D9E70B0D`
+  - `nami.exe` — `00F05E27CCF465331A658EB4E155BE1C6FF5CA27993F823C319D6C21E8E88736`
+
+---
+
+## 🗺 roadmap Nami
+
+| Статус | Направление | Что уже есть / что дальше |
+|:--|:--|:--|
+| ✅ готово | Ядро браузера | вкладки, сессии, сплит-экран, adblock и расширения Chrome |
+| ✅ готово | Nami AI | Pollinations, свой API, контекст страницы и субтитры YouTube |
+| ✅ готово | Внешний вид и интеграции | темы и обои, Nami Lens, мини-плеер и Discord Rich Presence |
+| 🧭 планируется | Автообновление | проверка и загрузка новых версий из GitHub Releases |
+| 🧭 планируется | Nami Lens | AI-разбор скриншотов и перевод |
+| 🧭 планируется | Установщик | цифровая подпись и меньше предупреждений SmartScreen |
+| 🧭 планируется | Nami AI | больше моделей и улучшенная работа с видео |
+
+---
+
 ## 🧰 стек технологий
 
 <a href="https://skillicons.dev">
